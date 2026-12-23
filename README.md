@@ -2,23 +2,23 @@
 ## 📌 Featured Repositories
 
 - 🐍 **Python** | 🐳 **Docker** | 🖥️ **Kivy** | 🤖 **ROS**  
-  [**vehicle-dashboard**](https://github.com/Miguel-Pinto99/vehicle-dashboard) – A dashboard system for EV monitoring and control built with Python.
+  [**vehicle-dashboard**](https://github.com/dr-pintas/vehicle-dashboard) – A dashboard system for EV monitoring and control built with Python.
 
 - 💻 **C#** | 🧱 **.NET** | 🐳 **Docker** | 🌐 **HTML** | 🗄️ **SQL** | 📡 **MQTT**  
-  [**employee-api**](https://github.com/Miguel-Pinto99/employee-api) – An app built in C# where the backend and frontend communicate through an MQTT broker.
+  [**employee-api**](https://github.com/dr-pintas/employee-api) – An app built in C# where the backend and frontend communicate through an MQTT broker.
 
 - 🐍 **Python** | 📷 **OpenCV** | 🪟 **Tkinter**  
-  [**rgb-thresholding**](https://github.com/Miguel-Pinto99/rgb-thresholding) – A Python project for color-based image segmentation.
+  [**rgb-thresholding**](https://github.com/dr-pintas/rgb-thresholding) – A Python project for color-based image segmentation.
 
 - 🐍 **Python** | ⚛️ **Reflex**  
-  [**typing-game**](https://github.com/Miguel-Pinto99/typing-game) – A fun Python game to improve typing speed.
+  [**typing-game**](https://github.com/dr-pintas/typing-game) – A fun Python game to improve typing speed.
 
 - 🐍 **Python** | 🌐 **Django REST** | 🐘 **PostgreSQL** | 🐳 **Docker**  
-  [**vehicles-api**](https://github.com/Miguel-Pinto99/vehicles-api) – A REST API for vehicles and owners, with specifications looked up by licence plate in Dutch RDW open data.
+  [**vehicles-api**](https://github.com/dr-pintas/vehicles-api) – A REST API for vehicles and owners, with specifications looked up by licence plate in Dutch RDW open data.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miguel-Pinto99&langs_count=10&layout=compact&hide=html,css" height="200"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Miguel-Pinto99&show_icons=true&hide=issues" height="200"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dr-pintas&langs_count=10&layout=compact&hide=html,css" height="200"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=dr-pintas&show_icons=true&hide=issues" height="200"/>
 </p>
 
 ## 🔧 I Worked On
