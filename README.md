@@ -7,7 +7,7 @@
 - 💻 **C#** | 🧱 **.NET** | 🐳 **Docker** | 🌐 **HTML** | 🗄️ **SQL** | 📡 **MQTT**  
   [**employee-api**](https://github.com/dr-pintas/employee-api) – An app built in C# where the backend and frontend communicate through an MQTT broker.
 
-- 🐍 **Python** | 📷 **OpenCV** | 🪟 **Tkinter**  
+- 🐍 **Python** | 📷 **OpenCV** | 🪟 **PySide6**  
   [**rgb-thresholding**](https://github.com/dr-pintas/rgb-thresholding) – A Python project for color-based image segmentation.
 
 - 🐍 **Python** | ⚛️ **Reflex**  
